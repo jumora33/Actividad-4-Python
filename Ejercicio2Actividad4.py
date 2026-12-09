@@ -1,24 +1,24 @@
-# -*- coding: utf-8 -*-
+
 
 
 import tkinter as tk
 from tkinter import messagebox
 
 class Vendedor:
-    # Atributos: nombre, apellidos, edad
+    
     def __init__(self, nombre, apellidos):
         self.nombre = nombre
         self.apellidos = apellidos
         self.edad = 0
 
-    # Muestra los datos del vendedor
+    
     def imprimir(self):
         info = f"Nombre del vendedor = {self.nombre}\n"
         info += f"Apellidos del vendedor = {self.apellidos}\n"
         info += f"Edad del vendedor = {self.edad}"
         messagebox.showinfo("Datos del vendedor", info)
 
-    # Verifica que la edad sea válida
+   
     def verificarEdad(self, edad):
         if 0 < edad < 18:
             raise ValueError("El vendedor debe ser mayor de 18 años.")
@@ -28,7 +28,7 @@ class Vendedor:
             self.edad = edad
 
 
-#Las excepciones IllegalArgumentException usadas en Java se reemplazaron por ValueError, que es la más similar en Python.
+
 
 def crear_vendedor():
     nombre = entry_nombre.get()
@@ -47,11 +47,11 @@ def crear_vendedor():
         messagebox.showerror("Error", str(e))
 
 
-# Ventana principal
+
 root = tk.Tk()
 root.title("Clase Vendedor")
 
-# Etiquetas y campos
+
 tk.Label(root, text="Nombre del vendedor:").grid(row=0, column=0, padx=5, pady=5)
 entry_nombre = tk.Entry(root)
 entry_nombre.grid(row=0, column=1, padx=5, pady=5)
